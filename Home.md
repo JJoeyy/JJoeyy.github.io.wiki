@@ -1,1 +1,1 @@
-Welcome to the JJoeyy.github.io wiki!
+Welcome to the tanzhuo wiki!
