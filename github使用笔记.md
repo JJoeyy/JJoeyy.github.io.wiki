@@ -19,7 +19,7 @@ HEAD指向的版本就是当前版本，因此，Git允许我们在版本的历�
 
 ###### 工作区和缓存区：
 
-![image](https://note.youdao.com/yws/public/resource/d8e9f6eaecd4e5a0be7f405b3380470a/xmlnote/01BAA31014DB40B1A704AF2216389EC5/1182)
+![image](https://note.youdao.com/yws/public/resource/d8e9f6eaecd4e5a0be7f405b3380470a/xmlnote/694700B1119740A0BCD8C7EFAB581F36/1196)
 
 Git跟踪并管理的是修改，而非文件。
 ###### Git远程库：
