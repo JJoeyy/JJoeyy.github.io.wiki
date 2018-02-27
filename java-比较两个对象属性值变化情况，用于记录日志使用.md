@@ -1,4 +1,4 @@
-转自 -->http://blog.csdn.net/I__Rookie/article/details/52604899
+转自 -->http://blog.csdn.net/I__Rookie/article/details/52604899<br>
 //俩个javabean 新老的对比
 ```
 private String contrastObj(Object oldBean, Object newBean) {
